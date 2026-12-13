@@ -1,0 +1,16 @@
+node_modules
+dist
+.next
+.env
+.env.local
+uploads
+*.log
+e2e/test-results
+e2e/report
+e2e/.teacher.json
+apps/web/public/monaco
+apps/web/public/mediapipe/wasm
+apps/web/public/mediapipe/*.task
+.devdata/
+dump.rdb
+test-results/

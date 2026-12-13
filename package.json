@@ -1,0 +1,20 @@
+{
+  "name": "aitr-smart-assessment-portal",
+  "private": true,
+  "description": "AITR \u00d7 Geeks of Gurukul \u2014 Smart Assessment & Live Proctoring Portal. Run: npm install, then npm run dev",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "postinstall": "node scripts/install-apps.mjs",
+    "dev": "node scripts/dev.mjs",
+    "start": "node scripts/dev.mjs --fast",
+    "seed": "node scripts/dev.mjs --seed-only --reset",
+    "test": "npm --prefix apps/api test",
+    "sandbox:build": "docker build -t aitr-sandbox:latest apps/compiler/sandbox"
+  },
+  "devDependencies": {
+    "mongodb-memory-server-core": "^10.1.4",
+    "mongodb": "^6.10.0"
+  }
+}
